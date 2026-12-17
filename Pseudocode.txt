@@ -1,0 +1,165 @@
+------------------------------
+Bag.java Pseudocode
+------------------------------
+
+START
+
+BEGIN CLASS Bag
+
+    DECLARE a private dynamic collection called items
+    ALLOW the collection to store generic data types
+
+    BEGIN Constructor
+        INITIALIZE items as an empty collection
+    END Constructor
+
+    BEGIN Method add(item)
+        ADD item to the collection
+    END Method
+
+    BEGIN Method remove(item)
+        IF item exists in the collection THEN
+            REMOVE the first matching occurrence of item
+        END IF
+    END Method
+
+    BEGIN Method contains(item)
+        IF item exists in the collection THEN
+            RETURN true
+        ELSE
+            RETURN false
+        END IF
+    END Method
+
+    BEGIN Method count(item)
+        SET total to 0
+
+        FOR EACH element in the collection
+            IF element equals item THEN
+                INCREMENT total by 1
+            END IF
+        END FOR
+
+        RETURN total
+    END Method
+
+    BEGIN Method printBag()
+        DISPLAY all elements in the collection
+    END Method
+
+END CLASS
+
+END
+
+
+------------------------------
+BagTest.java Pseudocode
+------------------------------
+
+
+START
+
+CREATE a Bag object called fruitBag that stores strings
+
+    ADD Apple to fruitBag
+    ADD Banana to fruitBag
+    ADD Apple to fruitBag
+    ADD Orange to fruitBag
+    ADD Banana to fruitBag
+    ADD Grape to fruitBag
+
+    DISPLAY "Original Bag Contents"
+    CALL fruitBag.printBag()
+
+    DISPLAY "Testing the Contains Method"
+    DISPLAY result of fruitBag.contains(Apple)
+    DISPLAY result of fruitBag.contains(Banana)
+    DISPLAY result of fruitBag.contains(Mango)
+
+    DISPLAY "Testing the Count Method"
+    DISPLAY result of fruitBag.count(Apple)
+    DISPLAY result of fruitBag.count(Banana)
+    DISPLAY result of fruitBag.count(Orange)
+    DISPLAY result of fruitBag.count(Mango)
+
+    DISPLAY removal message for Apple
+    CALL fruitBag.remove(Apple)
+
+    DISPLAY "Updated Bag Contents"
+    CALL fruitBag.printBag()
+
+    DISPLAY "Testing Contains After Removal"
+    DISPLAY result of fruitBag.contains(Apple)
+
+    DISPLAY "Testing Count After Removal"
+    DISPLAY result of fruitBag.count(Apple)
+
+END
+
+
+------------------------------
+BagTest2.java Pseudocode
+------------------------------
+
+
+START
+
+ CREATE a Bag object called fruitBag that stores strings
+
+    ADD Apple to fruitBag
+    ADD Banana to fruitBag
+    ADD Orange to fruitBag
+    ADD Grape to fruitBag
+    ADD Apple to fruitBag
+    ADD Banana to fruitBag
+    ADD Orange to fruitBag
+    ADD Banana to fruitBag
+    ADD Apple to fruitBag
+    ADD Grape to fruitBag
+    ADD Banana to fruitBag
+    ADD Orange to fruitBag
+    ADD Apple to fruitBag
+    ADD Banana to fruitBag
+
+    DISPLAY "Original Bag Contents"
+    CALL fruitBag.printBag()
+
+    DISPLAY "Testing the Contains Method"
+    DISPLAY result of fruitBag.contains(Apple)
+    DISPLAY result of fruitBag.contains(Banana)
+    DISPLAY result of fruitBag.contains(Orange)
+    DISPLAY result of fruitBag.contains(Grape)
+    DISPLAY result of fruitBag.contains(Mango)
+
+    DISPLAY "Testing the Count Method"
+    DISPLAY result of fruitBag.count(Apple)
+    DISPLAY result of fruitBag.count(Banana)
+    DISPLAY result of fruitBag.count(Orange)
+    DISPLAY result of fruitBag.count(Grape)
+    DISPLAY result of fruitBag.count(Mango)
+
+    DISPLAY removal message for two Bananas
+    CALL fruitBag.remove(Banana)
+    CALL fruitBag.remove(Banana)
+
+    DISPLAY removal message for one Orange
+    CALL fruitBag.remove(Orange)
+
+    DISPLAY removal message for two Grapes
+    CALL fruitBag.remove(Grape)
+    CALL fruitBag.remove(Grape)
+
+    DISPLAY "Updated Bag Contents"
+    CALL fruitBag.printBag()
+
+    DISPLAY "Testing Contains After Removal"
+    DISPLAY result of fruitBag.contains(Banana)
+    DISPLAY result of fruitBag.contains(Orange)
+    DISPLAY result of fruitBag.contains(Grape)
+
+    DISPLAY "Testing Count After Removal"
+    DISPLAY result of fruitBag.count(Banana)
+    DISPLAY result of fruitBag.count(Orange)
+    DISPLAY result of fruitBag.count(Grape)
+
+END
